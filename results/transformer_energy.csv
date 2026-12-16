@@ -1,0 +1,9 @@
+run,duration_s,energy_kwh,emissions_kg,model,target,phase,n_forecasts
+transformer_co2_intensity_train_0,128.976332323,0.0027428191833615,0.000801039052706,transformer,co2_intensity,train,
+transformer_co2_intensity_train_1,101.578417484,0.0022106578311124,0.0006456215800274,transformer,co2_intensity,train,
+transformer_co2_intensity_train_2,114.074551994,0.0024794160047841,0.0007241122782662,transformer,co2_intensity,train,
+transformer_co2_intensity_infer,0.1157234060000291,4.540116652771076e-08,1.3259389334784056e-08,transformer,co2_intensity,inference,364.0
+transformer_snsp_train_0,87.14007001599998,0.0018928011872363,0.0005527916966536,transformer,snsp,train,
+transformer_snsp_train_1,98.196314724,0.0021333751075736,0.0006230511969596,transformer,snsp,train,
+transformer_snsp_train_2,98.37915853700008,0.0021360988872224,0.0006238466755252,transformer,snsp,train,
+transformer_snsp_infer,0.0976961100000153,9.760135555438863e-09,2.850442999319077e-09,transformer,snsp,inference,348.0

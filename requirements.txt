@@ -1,0 +1,9 @@
+pandas
+numpy
+requests
+scikit-learn
+matplotlib
+codecarbon
+lightgbm
+# PyTorch with CUDA: install separately, see README
+pulp<4   # linear programming for the simulation; v4 changed the API

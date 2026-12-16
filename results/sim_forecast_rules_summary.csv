@@ -1,0 +1,26 @@
+source,rule,co2_tonnes,saving_vs_baseline_pct,oracle_saving_pct,share_of_oracle_kept_pct,biggest_jump_mw,unsafe_jumps,median_overshoot_mw,biggest_overshoot_mw,late_work_mwh,left_at_end_mwh
+perfect day-ahead,no rule,1094848,11.28,16.41,68.7,2280,2417,1286,2017,0,0
+perfect day-ahead,fixed 600,1106125,10.36,15.52,66.8,600,4026,284,337,0,0
+perfect day-ahead,fixed 300,1121946,9.08,14.27,63.6,300,880,4,37,1950,0
+perfect day-ahead,flexible,1120404,9.21,14.38,64.0,360,0,0,0,1385,0
+perfect day-ahead,flexible + margin,1123447,8.96,14.38,62.3,333,0,0,0,1790,0
+persistence,no rule,1170151,5.17,16.41,31.5,2280,2415,1282,2017,0,0
+persistence,fixed 600,1171538,5.06,15.52,32.6,600,4019,281,337,0,0
+persistence,fixed 300,1178362,4.51,14.27,31.6,300,803,4,37,1950,0
+persistence,flexible,1177913,4.55,14.38,31.6,360,2052,9,45,1385,0
+persistence,flexible + margin,1179988,4.38,14.38,30.4,333,56,4,15,1790,0
+linear regression,no rule,1142711,7.4,16.41,45.1,2280,1617,1128,2017,0,0
+linear regression,fixed 600,1145930,7.14,15.52,46.0,600,2936,283,337,0,0
+linear regression,fixed 300,1152580,6.6,14.27,46.2,300,815,4,37,0,0
+linear regression,flexible,1151093,6.72,14.38,46.7,352,2788,10,38,0,0
+linear regression,flexible + margin,1152529,6.6,14.38,45.9,322,25,4,8,0,0
+gradient boosting,no rule,1137150,7.85,16.41,47.8,2280,1987,1176,2017,0,0
+gradient boosting,fixed 600,1139560,7.65,15.52,49.3,600,3328,282,337,0,0
+gradient boosting,fixed 300,1144845,7.23,14.27,50.6,300,847,4,37,135,0
+gradient boosting,flexible,1143578,7.33,14.38,51.0,357,3375,8,34,0,0
+gradient boosting,flexible + margin,1144893,7.22,14.38,50.2,327,4,1,3,0,0
+transformer,no rule,1136047,7.94,16.41,48.4,2280,1767,1136,2017,0,0
+transformer,fixed 600,1138468,7.74,15.52,49.9,600,3219,282,337,0,0
+transformer,fixed 300,1144880,7.22,14.27,50.6,300,815,4,37,0,0
+transformer,flexible,1144036,7.29,14.38,50.7,349,1927,4,25,0,0
+transformer,flexible + margin,1145730,7.15,14.38,49.7,319,0,0,0,0,0

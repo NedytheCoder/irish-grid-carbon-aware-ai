@@ -1,0 +1,3 @@
+target,model,MAE,RMSE,best_iteration
+co2_intensity,gradient_boosting,20.615,26.099,1308
+snsp,gradient_boosting,6.622,8.4,675

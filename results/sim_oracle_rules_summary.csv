@@ -1,0 +1,5 @@
+run,co2_tonnes,saving_vs_baseline_pct,biggest_jump_mw,unsafe_jumps,hours_at_full_capacity,hours_switched_off,share_of_best_saving_kept_pct
+no rule,1031504,16.41,2280,2048,2682,5157,100.0
+fixed 600 MW (main),1042511,15.52,600,3732,1338,3732,94.6
+fixed 300 MW (check),1057919,14.27,300,727,621,2653,87.0
+flexible,1056608,14.38,355,0,617,2730,87.6

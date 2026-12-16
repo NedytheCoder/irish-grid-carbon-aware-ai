@@ -1,0 +1,5 @@
+target,model,MAE,RMSE
+co2_intensity,persistence,35.08,45.69
+co2_intensity,linear_regression,25.68,31.76
+snsp,persistence,10.47,13.61
+snsp,linear_regression,7.68,9.62

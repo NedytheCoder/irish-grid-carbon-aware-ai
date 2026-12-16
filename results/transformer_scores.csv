@@ -1,0 +1,3 @@
+target,model,MAE,RMSE,parameters
+co2_intensity,transformer,17.155,21.769,162817
+snsp,transformer,4.755,6.25,162817

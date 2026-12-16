@@ -1,0 +1,9 @@
+run,duration_s,energy_kwh,emissions_kg,model,target,phase,n_forecasts
+gbm_co2_intensity_train_0,11.405071300000031,7.815054453973878e-05,2.282382978299276e-05,gradient_boosting,co2_intensity,train,
+gbm_co2_intensity_train_1,5.062501692000012,3.068857934874512e-05,8.962585167675488e-06,gradient_boosting,co2_intensity,train,
+gbm_co2_intensity_train_2,11.905260010999996,8.039918255911172e-05,2.3480543459141708e-05,gradient_boosting,co2_intensity,train,
+gbm_co2_intensity_infer,1.5152224030000525,8.787063931438876e-06,2.5662578891111383e-06,gradient_boosting,co2_intensity,inference,366.0
+gbm_snsp_train_0,6.418874371999948,3.866794984631946e-05,1.1292956569239617e-05,gradient_boosting,snsp,train,
+gbm_snsp_train_1,5.791626065000003,3.857109996188258e-05,1.126467160603292e-05,gradient_boosting,snsp,train,
+gbm_snsp_train_2,7.582543385000008,4.9635891304079874e-05,1.4496138714368018e-05,gradient_boosting,snsp,train,
+gbm_snsp_infer,0.7155517539999892,3.7635134747671544e-06,1.0991323405354773e-06,gradient_boosting,snsp,inference,352.0
