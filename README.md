@@ -1,7 +1,7 @@
 # irish-grid-carbon-aware-ai
 
 Wind-following AI training under grid-stability ramp limits on the All-Island (Ireland and Northern Ireland) grid.
-NCI MSc AI, Emerging AI Technologies and Sustainability (H9ETS), group CA.
+NCI MSc AI, Emerging AI Technologies and Sustainability (H9ETS), group CA with my fellow engineer Oluwanifemi Oyeleye Oyewole; @https://github.com/nifoyewole
 
 ## Setup (Windows)
 
